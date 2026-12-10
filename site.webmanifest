@@ -1,0 +1,16 @@
+{
+  "name": "Doʻkonbor — Telegram Mini App Doʻkon Konstruktori",
+  "short_name": "Doʻkonbor",
+  "description": "Oʻzbekistonda Telegram Mini App va avtomatlashtirilgan savdo boti konstruktori.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#229ED9",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

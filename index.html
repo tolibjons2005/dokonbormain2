@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doʻkonbor — Telegram Mini App Onlayn Doʻkon Konstruktori</title>
+  <meta name="description" content="Telegram ichida 5 daqiqada onlayn doʻkon oching. 1-Click Managed Bot, Mini App vitrina, Payme, Click, CBU USD→UZS kursi va 10 ta mahsulot bepul." />
+  <meta name="keywords" content="Telegram doʻkon ochish, Telegram Mini App konstruktor, Oʻzbekiston onlayn doʻkon, Telegram savdo boti, Payme Click Telegram bot, Doʻkonbor" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#229ED9" />
+
+  <link rel="canonical" href="https://dokonbor.uz/" />
+  <link rel="alternate" hreflang="uz" href="https://dokonbor.uz/" />
+  <link rel="alternate" hreflang="ru" href="https://dokonbor.uz/ru/" />
+  <link rel="alternate" hreflang="en" href="https://dokonbor.uz/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://dokonbor.uz/" />
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="/site.webmanifest" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Doʻkonbor" />
+  <meta property="og:locale" content="uz_UZ" />
+  <meta property="og:locale:alternate" content="ru_RU" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:url" content="https://dokonbor.uz/" />
+  <meta property="og:title" content="Doʻkonbor — Telegram ichida 5 daqiqada onlayn doʻkon oching" />
+  <meta property="og:description" content="Oʻzbekiston sotuvchilari uchun Telegram Mini App vitrinasi va 1-Click savdo boti konstruktori. Payme, Click, karta cheki, BTS yetkazish va CBU avto-kurs." />
+  <meta property="og:image" content="https://dokonbor.uz/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Doʻkonbor — Telegram Mini App Doʻkon Konstruktori" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Doʻkonbor — Telegram Mini App Onlayn Doʻkon Konstruktori" />
+  <meta name="twitter:description" content="1-Click Telegram Bot, Mini App vitrina, Payme/Click va 10 ta mahsulot bepul. Hoziroq @dokonbor_app orqali ishga tushiring." />
+  <meta name="twitter:image" content="https://dokonbor.uz/assets/og-image.png" />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/styles.css" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://dokonbor.uz/#organization",
+        "name": "Doʻkonbor",
+        "legalName": "«YORQIN-SOFTWARE-SOLUTIONS» MChJ",
+        "url": "https://dokonbor.uz/",
+        "logo": "https://dokonbor.uz/assets/favicon.svg",
+        "email": "ceo@dokonbor.uz",
+        "telephone": "+998 77 298 5757",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "UZ",
+          "addressLocality": "Toshkent",
+          "streetAddress": "Olmazor tumani, Bustonobod MFY, Qoraqamish 2/1 daxasi, 33-uy, 24-xonadon"
+        },
+        "sameAs": [
+          "https://t.me/dokonbor_uz",
+          "https://t.me/dokonbor_app"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dokonbor.uz/#website",
+        "url": "https://dokonbor.uz/",
+        "name": "Doʻkonbor",
+        "inLanguage": "uz",
+        "publisher": { "@id": "https://dokonbor.uz/#organization" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://dokonbor.uz/#software",
+        "name": "Doʻkonbor",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, Telegram Mini App, iOS, Android",
+        "url": "https://dokonbor.uz/",
+        "inLanguage": ["uz", "ru", "en"],
+        "publisher": { "@id": "https://dokonbor.uz/#organization" },
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "UZS",
+          "lowPrice": "0",
+          "highPrice": "299000",
+          "offerCount": "4"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://dokonbor.uz/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Payme yoki Click merchantim boʻlmasa ham Doʻkonbor'ni ishlata olamanmi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ha, albatta. Doʻkonbor'da 16 xonali oddiy Uzcard/Humo kartaga oʻtkazma (mijoz toʻlov cheki skrinshotini yuklaydi) hamda olib ketishda yoki yetkazishda naqd toʻlov rejimlari tayyor mavjud."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "1 bosishda Telegram bot ochish uchun dasturchi kerakmi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yoʻq. Telegram Bot API Managed Bot texnologiyasi orqali bitta tugmani bosasiz — shaxsiy botingiz yaratiladi va doʻkoningizga avtomatik ulanadi."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Tovarlarni dollarda olsam, har kuni narxni qoʻlda oʻzgartiramanmi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yoʻq. Pro tarifidan boshlab mahsulot narxini USD ($) da kiritib qoʻysangiz kifoya — tizim har kuni Markaziy bank (CBU) rasmiy kursiga koʻra soʻmdagi narxlarni avtomatik yangilaydi."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Mening mijozlarim va buyurtmalarim boshqa doʻkonlarga koʻrinmaydimi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Koʻrinmaydi. Doʻkonbor marketpleys emas, balki mustaqil SaaS konstruktor. Har bir doʻkon alohida izolyatsiyalangan muhitda, oʻz boti va shaxsiy mijozlar bazasi bilan ishlaydi."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Bepul tarifda qancha vaqt foydalanish mumkin?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Free tarif muddatsiz bepul: 10 tagacha mahsulot qoʻshish, 1 ta olib ketish punkti ulash va Telegram Mini App orqali haqiqiy buyurtmalar qabul qilish mumkin."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Savol yoki texnik yordam kerak boʻlsa qayerga murojaat qilaman?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Asosiy botimiz t.me/dokonbor_app, rasmiy Telegram kanalimiz t.me/dokonbor_uz, email ceo@dokonbor.uz yoki +998 77 298 5757 raqami orqali bogʻlanishingiz mumkin."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Asosiy kontentga oʻtish</a>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="/" class="brand" aria-label="Doʻkonbor bosh sahifa">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M4 9.5L6.2 4H17.8L20 9.5M4 9.5C4 11.2 5.3 12.5 7 12.5C8.7 12.5 10 11.2 10 9.5C10 11.2 11.3 12.5 13 12.5C14.7 12.5 16 11.2 16 9.5C16 11.2 17.3 12.5 19 12.5C20.1 12.5 20 10.8 20 9.5M4 9.5V19C4 19.6 4.4 20 5 20H19C19.6 20 20 19.6 20 19V9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span>Doʻkonbor</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Asosiy navigatsiya">
+        <a href="#compare">Nega Doʻkonbor?</a>
+        <a href="#features">Imkoniyatlar</a>
+        <a href="#uzbekistan">Toʻlov &amp; Yetkazish</a>
+        <a href="#pricing">Tariflar</a>
+        <a href="#faq">Savollar</a>
+      </nav>
+
+      <div class="header-actions">
+        <nav class="lang-switcher" aria-label="Tilni tanlash">
+          <a href="/" class="lang-link is-active" hreflang="uz" aria-current="page">UZ</a>
+          <a href="/ru/" class="lang-link" hreflang="ru">RU</a>
+          <a href="/en/" class="lang-link" hreflang="en">EN</a>
+        </nav>
+
+        <a href="https://t.me/dokonbor_uz" target="_blank" rel="noopener noreferrer" class="channel-icon-btn header-desktop-channel" aria-label="Doʻkonbor Telegram kanali (@dokonbor_uz)" title="Telegram kanal: @dokonbor_uz">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M21.9 4.6c.3-1.2-.5-1.7-1.4-1.3L2.8 10.1c-1.2.5-1.2 1.2-.2 1.5l4.5 1.4 10.5-6.6c.5-.3.9-.1.6.2l-8.5 7.7-.3 4.7c.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l2.7-14.4z"/>
+          </svg>
+        </a>
+
+        <a href="https://t.me/dokonbor_app" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm header-desktop-cta">
+          Doʻkon ochish
+        </a>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Menyuni ochish">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <div class="mobile-drawer-links">
+          <a href="#compare">Nega Doʻkonbor?</a>
+          <a href="#features">Imkoniyatlar</a>
+          <a href="#uzbekistan">Toʻlov &amp; Yetkazish</a>
+          <a href="#pricing">Tariflar</a>
+          <a href="#faq">Savollar</a>
+        </div>
+        <div class="mobile-drawer-footer">
+          <a href="https://t.me/dokonbor_app" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-md btn-full">Telegram botda bepul boshlash</a>
+          <a href="https://t.me/dokonbor_uz" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-md btn-full">Telegram kanal (@dokonbor_uz)</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Oʻzbekiston Telegram sotuvchilari uchun SaaS konstruktor
+          </span>
+
+          <h1 class="hero-title">
+            Telegram ichida 5 daqiqada <span class="accent">onlayn doʻkon</span> oching
+          </h1>
+
+          <p class="hero-lead">
+            «Narxi qancha lichkaga?» yozishmalarini toʻxtating. Mijozlaringiz Telegram'dan chiqmasdan oʻlcham va rang tanlaydi, yetkazib berishni belgilaydi hamda Payme, Click yoki karta cheki orqali toʻlov qiladi.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="https://t.me/dokonbor_app" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M21.9 4.6c.3-1.2-.5-1.7-1.4-1.3L2.8 10.1c-1.2.5-1.2 1.2-.2 1.5l4.5 1.4 10.5-6.6c.5-.3.9-.1.6.2l-8.5 7.7-.3 4.7c.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l2.7-14.4z"/>
+              </svg>
+              10 ta mahsulot bilan bepul boshlash
+            </a>
+            <a href="https://t.me/dokonbor_uz" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">
+              Telegram kanal (@dokonbor_uz)
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <strong>1-Click Bot</strong>
+              <span>Kod yozmasdan shaxsiy savdo boti</span>
+            </div>
+            <div class="metric-item">
+              <strong>Payme · Click · Karta</strong>
+              <span>Barcha mahalliy toʻlov usullari</span>
+            </div>
+            <div class="metric-item">
+              <strong>USD → UZS CBU</strong>
+              <span>Markaziy bank kursida avto-narx</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Interactive Telegram Mini App Preview -->
+        <div class="sim-wrapper" id="simRoot" data-currency="soʻm">
+          <div class="sim-controls">
+            <span>Brend rangini sinang:</span>
+            <div class="swatch-group" role="group" aria-label="Doʻkon brend rangi">
+              <button type="button" class="swatch is-active" data-color="#229ed9" style="--sw:#229ed9" aria-label="Telegram koʻk" aria-pressed="true"></button>
+              <button type="button" class="swatch" data-color="#0f172a" style="--sw:#0f172a" aria-label="Qora" aria-pressed="false"></button>
+              <button type="button" class="swatch" data-color="#10b981" style="--sw:#10b981" aria-label="Zumrad" aria-pressed="false"></button>
+              <button type="button" class="swatch" data-color="#7c3aed" style="--sw:#7c3aed" aria-label="Binafsha" aria-pressed="false"></button>
+            </div>
+          </div>
+
+          <div class="phone-frame" aria-label="Telegram Mini App jonli koʻrinishi">
+            <div class="phone-screen">
+              <div class="tg-bar">
+                <span class="tg-pill">Mini App</span>
+                <div class="tg-bar-title">
+                  <strong>Noor Store</strong>
+                  <span>@dokonbor_app</span>
+                </div>
+                <span style="font-size:12px;color:#64748b;font-weight:600">UZS</span>
+              </div>
+
+              <div class="sim-body">
+                <div class="sim-shop-banner">
+                  <div>
+                    <strong>Yangi kolleksiya</strong>
+                    <span>Toshkent &amp; BTS yetkazish</span>
+                  </div>
+                  <span class="sim-cbu-badge">CBU Avto</span>
+                </div>
+
+                <div class="sim-product-card">
+                  <div class="sim-product-top">
+                    <div class="sim-thumb" aria-hidden="true">
+                      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <path d="M16 10a4 4 0 0 1-8 0"/>
+                      </svg>
+                    </div>
+                    <div class="sim-product-meta">
+                      <strong>Minimalist Oversize Hoodie</strong>
+                      <div class="sim-price-row">
+                        <span class="sim-price-uzs" id="simPriceUzs">345 000 soʻm</span>
+                        <span class="sim-price-usd" id="simPriceUsd">$27</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <span class="sim-variant-label">Oʻlchamni tanlang:</span>
+                  <div class="sim-variants" role="group" aria-label="Oʻlcham tanlash">
+                    <button type="button" class="sim-var-btn is-active" data-uzs="345000" data-usd="$27" aria-pressed="true">M</button>
+                    <button type="button" class="sim-var-btn" data-uzs="360000" data-usd="$28" aria-pressed="false">L</button>
+                    <button type="button" class="sim-var-btn" data-uzs="385000" data-usd="$30" aria-pressed="false">XL</button>
+                  </div>
+
+                  <div class="sim-pay-pills">
+                    <span class="sim-pay-pill">Payme</span>
+                    <span class="sim-pay-pill">Click</span>
+                    <span class="sim-pay-pill">Karta cheki</span>
+                    <span class="sim-pay-pill">Naqd</span>
+                  </div>
+
+                  <button type="button" class="sim-add-btn" id="simAddBtn" data-added="✓ Savatga qoʻshildi">
+                    Savatga qoʻshish
+                  </button>
+                </div>
+
+                <div class="sim-cart-bar">
+                  <span>Savat (<span id="simCartCount">1</span> ta)</span>
+                  <strong id="simCartTotal">345 000 soʻm</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Before / After Comparison -->
+    <section class="section section-subtle" id="compare">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Nega Doʻkonbor?</span>
+          <h2 class="section-title">Oddiy Telegram kanalda sotish va Doʻkonbor oʻrtasidagi farq</h2>
+          <p class="section-desc">
+            Menejerlar har bir mijozga bittadan narx va oʻlcham tushuntirishga vaqt yoʻqotmasin — xarid jarayonini toʻliq avtomatlashtiring.
+          </p>
+        </div>
+
+        <div class="compare-grid">
+          <article class="compare-card">
+            <span class="compare-tag is-before">Avval — Qoʻlda savdo</span>
+            <h3>Lichkada tartibsiz yozishmalar</h3>
+            <ul class="compare-list">
+              <li><span class="list-icon is-no" aria-hidden="true">✕</span> Har bir post ostida «Narxi qancha?», «Razmeri bormi?» degan oʻnlab savollar.</li>
+              <li><span class="list-icon is-no" aria-hidden="true">✕</span> Kechasi yozgan mijoz javob kutib, raqobatchidan sotib oladi.</li>
+              <li><span class="list-icon is-no" aria-hidden="true">✕</span> Buyurtma, manzil va toʻlov skrinshotlari chatlarda aralashib yoʻqolib ketadi.</li>
+              <li><span class="list-icon is-no" aria-hidden="true">✕</span> Dollar kursi oʻzgarsa, yuzlab post narxlarini qoʻlda tahrirlashga toʻgʻri keladi.</li>
+            </ul>
+          </article>
+
+          <article class="compare-card is-after">
+            <span class="compare-tag is-after">Doʻkonbor bilan — Avtomatlashgan</span>
+            <h3>24/7 ishlaydigan shaxsiy Mini App vitrina</h3>
+            <ul class="compare-list">
+              <li><span class="list-icon is-yes" aria-hidden="true">✓</span> Mijoz Telegram'dan chiqmasdan katalog, narx, rang va oʻlchamlarni oʻzi koʻradi.</li>
+              <li><span class="list-icon is-yes" aria-hidden="true">✓</span> Buyurtma tunu kun qabul qilinadi va tayyor chek bilan kabinetingizga tushadi.</li>
+              <li><span class="list-icon is-yes" aria-hidden="true">✓</span> Har bir buyurtma holati, toʻlov usuli va yetkazish manzili alohida tizimda saqlanadi.</li>
+              <li><span class="list-icon is-yes" aria-hidden="true">✓</span> USD da kiritilgan narxlar har kuni Markaziy bank (CBU) kursiga koʻra avtomatik yangilanadi.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Bento Grid -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head is-center">
+          <span class="eyebrow">Platforma imkoniyatlari</span>
+          <h2 class="section-title">Sotuvni tezlashtiruvchi barcha vositalar bitta joyda</h2>
+          <p class="section-desc">
+            Dasturchi yollamasdan va server sotib olmasdan professional Telegram doʻkonini boshqaring.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="10" rx="2"/>
+                <circle cx="12" cy="5" r="2"/>
+                <path d="M12 7v4"/>
+                <line x1="8" y1="16" x2="8" y2="16"/>
+                <line x1="16" y1="16" x2="16" y2="16"/>
+              </svg>
+            </div>
+            <h3>1-Click Managed Telegram Bot</h3>
+            <p>Murakkab sozlamalarsiz bitta bosishda shaxsiy doʻkon botingizni yarating va Telegram Mini App vitrinangizga ulang.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon is-emerald" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                <path d="M2 17l10 5 10-5"/>
+                <path d="M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+            <h3>Brending va Variantlar</h3>
+            <p>Doʻkoningiz ranglarini brendingizga moslang, har bir mahsulotga rang, oʻlcham, hajm kabi parametr va variantlar qoʻshing.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="22" y1="2" x2="11" y2="13"/>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+            </div>
+            <h3>4 tagacha kanalga avto-post</h3>
+            <p>Yangi mahsulot qoʻshishingiz bilan u toʻgʻridan-toʻgʻri «Sotib olish» tugmasi bilan birga 4 tagacha Telegram kanalingizga avtomatik joylanadi.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon is-emerald" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="1" x2="12" y2="23"/>
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+              </svg>
+            </div>
+            <h3>Markaziy bank (CBU) avto-kursi</h3>
+            <p>Import tovarlar narxini USD ($) da belgilang — Doʻkonbor har kuni Oʻzbekiston Markaziy banki kursi boʻyicha soʻmdagi narxni yangilab turadi.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="16" y1="13" x2="8" y2="13"/>
+                <line x1="16" y1="17" x2="8" y2="17"/>
+              </svg>
+            </div>
+            <h3>Excel import va analitika</h3>
+            <p>Yuzlab mahsulotlarni Excel fayl orqali bir necha soniyada yuklang, daromad va top mahsulotlarni qulay grafiklarda kuzating.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon is-emerald" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3>Toʻliq izolyatsiya va xavfsizlik</h3>
+            <p>Har bir doʻkon alohida baza va botda ishlaydi — mijozlaringiz raqobatchilarga koʻrinmaydi. Maʼlumotlar Oʻzbekiston serverlarida saqlanadi.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Uzbekistan Payments & Delivery -->
+    <section class="section section-subtle" id="uzbekistan">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Oʻzbekiston bozoriga moslashgan</span>
+          <h2 class="section-title">Mahalliy toʻlov tizimlari va qulay yetkazib berish</h2>
+          <p class="section-desc">
+            Merchantingiz boʻlsa ham, endigina boshlayotgan boʻlsangiz ham — mijozlaringiz oʻzlari oʻrgangan usulda toʻlaydi va buyurtmani qabul qiladi.
+          </p>
+        </div>
+
+        <div class="uz-grid">
+          <div class="uz-card">
+            <h3>Toʻlov usullari</h3>
+            <p>Avtomatik onlayn ekvayringdan tortib oddiy kartaga oʻtkazma va naqd toʻlovgacha hammasi tayyor.</p>
+            <div class="chip-grid">
+              <span class="method-chip"><span class="method-dot"></span> Payme</span>
+              <span class="method-chip"><span class="method-dot"></span> Click</span>
+              <span class="method-chip"><span class="method-dot is-emerald"></span> Uzcard / Humo karta cheki</span>
+              <span class="method-chip"><span class="method-dot is-emerald"></span> Yetkazishda naqd toʻlov</span>
+              <span class="method-chip"><span class="method-dot"></span> Telegram Stars</span>
+            </div>
+          </div>
+
+          <div class="uz-card">
+            <h3>Yetkazib berish va olib ketish</h3>
+            <p>Toshkent boʻylab kuryer, viloyatlarga BTS pochta hamda interaktiv xaritadagi olib ketish punktlari.</p>
+            <div class="chip-grid">
+              <span class="method-chip"><span class="method-dot is-emerald"></span> Olib ketish punktlari (xarita bilan)</span>
+              <span class="method-chip"><span class="method-dot"></span> Shahar ichi kuryer</span>
+              <span class="method-chip"><span class="method-dot"></span> BTS / Viloyatlarga pochta</span>
+              <span class="method-chip"><span class="method-dot is-emerald"></span> Buyurtma holatini kuzatish</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Step Launch -->
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <div class="section-head is-center">
+          <span class="eyebrow">3 oddiy qadam</span>
+          <h2 class="section-title">Bugunoq birinchi buyurtmangizni qabul qiling</h2>
+          <p class="section-desc">Hech qanday texnik bilim talab qilinmaydi — hammasi Telegram ichida bajariladi.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num">01</span>
+            <h3>@dokonbor_app botini oching</h3>
+            <p>Telegram'da asosiy botga kiring, doʻkoningiz nomini yozing va 10 ta mahsulotgacha bepul tarifda ish boshlang.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">02</span>
+            <h3>Mahsulot va toʻlovni ulang</h3>
+            <p>Mahsulotlarni qoʻlda yoki Excel orqali yuklang, olib ketish punkti hamda Payme, Click yoki karta maʼlumotlarini kiriting.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">03</span>
+            <h3>Ulashing va soting</h3>
+            <p>Doʻkon havolasini Telegram kanalingizga, Instagram bio'ga yoki reklamaga qoʻying va 24/7 buyurtma oling.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section section-subtle" id="pricing">
+      <div class="container">
+        <div class="section-head is-center">
+          <span class="eyebrow">Shaffof tariflar</span>
+          <h2 class="section-title">Biznesingiz hajmiga mos tarifni tanlang</h2>
+          <p class="section-desc">Bepul boshlang, savdolaringiz oʻsgani sari kerakli imkoniyatlarga oʻting. Yillik toʻlovda 20% tejang.</p>
+        </div>
+
+        <div class="billing-switch-wrap">
+          <div class="billing-switch" role="group" aria-label="Toʻlov davrini tanlash">
+            <button type="button" class="billing-btn is-active" data-billing="monthly" aria-pressed="true">Oylik</button>
+            <button type="button" class="billing-btn" data-billing="yearly" aria-pressed="false">
+              Yillik <span class="save-tag">-20%</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Free -->
+          <article class="plan-card">
+            <h3 class="plan-name">Free</h3>
+            <p class="plan-subtitle">Platformani sinab koʻrish va ilk sotuvlarni boshlash uchun</p>
+            <div class="plan-price-block">
+              <span class="plan-amount" data-price-monthly="0 soʻm" data-price-yearly="0 soʻm">0 soʻm</span>
+              <span class="plan-period">/ oy</span>
+              <span class="plan-annual-note" data-note-monthly="Muddatsiz bepul" data-note-yearly="Muddatsiz bepul">Muddatsiz bepul</span>
+            </div>
+            <ul class="plan-features">
+              <li><span class="check-mark">✓</span> 10 tagacha mahsulot</li>
+              <li><span class="check-mark">✓</span> 1 ta parametr, 2 ta variant</li>
+              <li><span class="check-mark">✓</span> 1 ta olib ketish punkti</li>
+              <li><span class="check-mark">✓</span> Karta cheki va naqd toʻlov</li>
+              <li><span class="check-mark">✓</span> Tayyor Telegram Mini App</li>
+            </ul>
+            <a href="https://t.me/dokonbor_app" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-md btn-full">Bepul boshlash</a>
+          </article>
+
+          <!-- Pro -->
+          <article class="plan-card">
+            <h3 class="plan-name">Pro</h3>
+            <p class="plan-subtitle">Faol sotuvchilar va import tovarlar uchun qulay paket</p>
+            <div class="plan-price-block">
+              <span class="plan-amount" data-price-monthly="99 000" data-price-yearly="79 000">99 000</span>
+              <span class="plan-period">soʻm / oy</span>
+              <span class="plan-annual-note" data-note-monthly="" data-note-yearly="Yillik toʻlov: 948 000 soʻm/yil"></span>
+            </div>
+            <ul class="plan-features">
+              <li><span class="check-mark">✓</span> 100 tagacha mahsulot</li>
+              <li><span class="check-mark">✓</span> 3 ta parametr, 5 ta variant</li>
+              <li><span class="check-mark">✓</span> 2 ta olib ketish punkti</li>
+              <li><span class="check-mark">✓</span> Excel orqali ommaviy yuklash</li>
+              <li><span class="check-mark">✓</span> CBU USD → UZS avto-kurs</li>
+              <li><span class="check-mark">✓</span> Kengaytirilgan analitika</li>
+            </ul>
+            <a href="https://t.me/dokonbor_app" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-md btn-full">Pro tanlash</a>
+          </article>
+
+          <!-- Business -->
+          <article class="plan-card is-popular">
+            <span class="popular-pill">Eng ommabop</span>
+            <h3 class="plan-name">Business</h3>
+            <p class="plan-subtitle">Shaxsiy bot, brending va Payme/Click integratsiyasi</p>
+            <div class="plan-price-block">
+              <span class="plan-amount" data-price-monthly="109 000" data-price-yearly="87 000">109 000</span>
+              <span class="plan-period">soʻm / oy</span>
+              <span class="plan-annual-note" data-note-monthly="" data-note-yearly="Yillik toʻlov: 1 044 000 soʻm/yil"></span>
+            </div>
+            <ul class="plan-features">
+              <li><span class="check-mark">✓</span> 300 tagacha mahsulot</li>
+              <li><span class="check-mark">✓</span> Shaxsiy 1-Click Telegram Bot</li>
+              <li><span class="check-mark">✓</span> Payme va Click integratsiyasi</li>
+              <li><span class="check-mark">✓</span> Shaxsiy brend ranglari</li>
+              <li><span class="check-mark">✓</span> 5 ta olib ketish punkti</li>
+              <li><span class="check-mark">✓</span> Excel import + CBU + Analitika</li>
+            </ul>
+            <a href="https://t.me/dokonbor_app" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-md btn-full">Business boshlash</a>
+          </article>
+
+          <!-- Premium -->
+          <article class="plan-card">
+            <h3 class="plan-name">Premium</h3>
+            <p class="plan-subtitle">Katta katalog va cheksiz filiallarga ega brendlar uchun</p>
+            <div class="plan-price-block">
+              <span class="plan-amount" data-price-monthly="299 000" data-price-yearly="239 000">299 000</span>
+              <span class="plan-period">soʻm / oy</span>
+              <span class="plan-annual-note" data-note-monthly="" data-note-yearly="Yillik toʻlov: 2 868 000 soʻm/yil"></span>
+            </div>
+            <ul class="plan-features">
+              <li><span class="check-mark">✓</span> Cheksiz mahsulotlar</li>
+              <li><span class="check-mark">✓</span> Cheksiz olib ketish punktlari</li>
+              <li><span class="check-mark">✓</span> Shaxsiy 1-Click Telegram Bot</li>
+              <li><span class="check-mark">✓</span> Payme va Click integratsiyasi</li>
+              <li><span class="check-mark">✓</span> Shaxsiy brend ranglari</li>
+              <li><span class="check-mark">✓</span> Barcha Pro &amp; Business funksiyalari</li>
+            </ul>
+            <a href="https://t.me/dokonbor_app" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-md btn-full">Premium tanlash</a>
+          </article>
+        </div>
+
+        <p class="pricing-footnote">
+          Obuna toʻlovlarini Payme, Click yoki Telegram Stars orqali amalga oshirish mumkin. Barcha narxlar soʻmda (UZS) koʻrsatilgan.
+        </p>
+
+        <!-- Telegram Channel Banner -->
+        <div class="channel-banner">
+          <div>
+            <span class="channel-pill">Rasmiy Telegram kanal · @dokonbor_uz</span>
+            <h3>Yangiliklar, yangi funksiyalar va sotuv boʻyicha tavsiyalar</h3>
+            <p>Doʻkonbor rasmiy kanaliga obuna boʻling — platforma yangilanishlari, video qoʻllanmalar va Oʻzbekiston e-commerce boʻyicha foydali maslahatlarni birinchi boʻlib oling.</p>
+          </div>
+          <a href="https://t.me/dokonbor_uz" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+            Kanalga obuna boʻlish →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head is-center">
+          <span class="eyebrow">Koʻp soʻraladigan savollar</span>
+          <h2 class="section-title">Aniq va qisqa javoblar</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>Payme yoki Click merchantim boʻlmasa ham Doʻkonbor'ni ishlata olamanmi?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <p>Ha, albatta. Doʻkonbor'da 16 xonali oddiy Uzcard/Humo kartaga oʻtkazma (mijoz toʻlov cheki skrinshotini yuklaydi) hamda olib ketishda yoki yetkazishda naqd toʻlov rejimlari tayyor mavjud.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>1 bosishda Telegram bot ochish uchun dasturchi kerakmi?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Yoʻq. Telegram Bot API Managed Bot texnologiyasi orqali bitta tugmani bosasiz — shaxsiy botingiz yaratiladi va doʻkoningizga avtomatik ulanadi.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Tovarlarni dollarda olsam, har kuni narxni qoʻlda oʻzgartiramanmi?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Yoʻq. Pro tarifidan boshlab mahsulot narxini USD ($) da kiritib qoʻysangiz kifoya — tizim har kuni Markaziy bank (CBU) rasmiy kursiga koʻra soʻmdagi narxlarni avtomatik yangilaydi.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Mening mijozlarim va buyurtmalarim boshqa doʻkonlarga koʻrinmaydimi?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Koʻrinmaydi. Doʻkonbor marketpleys emas, balki mustaqil SaaS konstruktor. Har bir doʻkon alohida izolyatsiyalangan muhitda, oʻz boti va shaxsiy mijozlar bazasi bilan ishlaydi.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Bepul tarifda qancha vaqt foydalanish mumkin?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Free tarif muddatsiz bepul: 10 tagacha mahsulot qoʻshish, 1 ta olib ketish punkti ulash va Telegram Mini App orqali haqiqiy buyurtmalar qabul qilish mumkin.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Savol yoki texnik yordam kerak boʻlsa qayerga murojaat qilaman?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Asosiy botimiz <a href="https://t.me/dokonbor_app" target="_blank" rel="noopener noreferrer" style="color:var(--brand);font-weight:600">t.me/dokonbor_app</a>, rasmiy Telegram kanalimiz <a href="https://t.me/dokonbor_uz" target="_blank" rel="noopener noreferrer" style="color:var(--brand);font-weight:600">t.me/dokonbor_uz</a>, email <a href="mailto:ceo@dokonbor.uz" style="color:var(--brand);font-weight:600">ceo@dokonbor.uz</a> yoki <a href="tel:+998772985757" style="color:var(--brand);font-weight:600">+998 77 298 5757</a> raqami orqali bogʻlanishingiz mumkin.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+      <div class="container">
+        <div class="final-cta-box">
+          <h2>Doʻkoningizni bugunoq Telegram'ga olib chiqing</h2>
+          <p>10 ta mahsulotgacha bepul boshlang. Mijozlaringizga qulay xarid tajribasini taqdim eting va buyurtmalaringizni tartibga soling.</p>
+          <div class="final-cta-actions">
+            <a href="https://t.me/dokonbor_app" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+              @dokonbor_app botini ochish
+            </a>
+            <a href="https://t.me/dokonbor_uz" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">
+              @dokonbor_uz kanaliga oʻtish
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="/" class="brand footer-brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M4 9.5L6.2 4H17.8L20 9.5M4 9.5C4 11.2 5.3 12.5 7 12.5C8.7 12.5 10 11.2 10 9.5C10 11.2 11.3 12.5 13 12.5C14.7 12.5 16 11.2 16 9.5C16 11.2 17.3 12.5 19 12.5C20.1 12.5 20 10.8 20 9.5M4 9.5V19C4 19.6 4.4 20 5 20H19C19.6 20 20 19.6 20 19V9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span>Doʻkonbor</span>
+          </a>
+          <p class="footer-about">
+            «YORQIN-SOFTWARE-SOLUTIONS» MChJ tomonidan Oʻzbekiston tadbirkorlari uchun ishlab chiqilgan Telegram Mini App va savdo boti konstruktori.
+          </p>
+          <div class="footer-contact-item">STIR (INN): 313478821</div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Platforma</h4>
+          <ul class="footer-links">
+            <li><a href="#compare">Nega Doʻkonbor?</a></li>
+            <li><a href="#features">Imkoniyatlar</a></li>
+            <li><a href="#uzbekistan">Toʻlov &amp; Yetkazish</a></li>
+            <li><a href="#pricing">Tariflar</a></li>
+            <li><a href="#faq">Savollar</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hujjatlar va tillar</h4>
+          <ul class="footer-links">
+            <li><a href="/oferta/">Ommaviy oferta</a></li>
+            <li><a href="/privacy/">Maxfiylik siyosati</a></li>
+            <li><a href="/" hreflang="uz">Oʻzbekcha (UZ)</a></li>
+            <li><a href="/ru/" hreflang="ru">Русский (RU)</a></li>
+            <li><a href="/en/" hreflang="en">English (EN)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Aloqa</h4>
+          <ul class="footer-links">
+            <li><a href="https://t.me/dokonbor_app" target="_blank" rel="noopener noreferrer">Telegram Bot: @dokonbor_app</a></li>
+            <li><a href="https://t.me/dokonbor_uz" target="_blank" rel="noopener noreferrer">Telegram Kanal: @dokonbor_uz</a></li>
+            <li><a href="tel:+998772985757">+998 77 298 5757</a></li>
+            <li><a href="mailto:ceo@dokonbor.uz">ceo@dokonbor.uz</a></li>
+            <li class="footer-contact-item">Toshkent sh., Olmazor tumani, Qoraqamish 2/1, 33-uy, 24-xonadon</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Doʻkonbor · «YORQIN-SOFTWARE-SOLUTIONS» MChJ. Barcha huquqlar himoyalangan.</span>
+        <span>Toshkent, Oʻzbekiston</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>
